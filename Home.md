@@ -1,0 +1,2 @@
+Welcome to the Scripts wiki!
+We are Hymmmn, a scripting organization here on GitHub. We make scripts for games on different platforms. Like ROBLOX and any other game that allows you to make your own games on the platform.
